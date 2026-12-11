@@ -1,3 +1,16 @@
+name: devops ca2 CI/CD Pipeline
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - '**.sh' # Only triggers if an sh file is added or modified
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
 
 
 jobs:
@@ -15,4 +28,26 @@ jobs:
             bash -n "$script"      # Built-in Bash syntax check
             shellcheck "$script"   # Static analysis for common Bash bugs
           done
+
+
+
+  cd-deploy:
+    needs: ci-html
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Upload site files
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: '.'
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
 
