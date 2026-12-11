@@ -1,0 +1,96 @@
+ 1997  clear
+ 1998  git clone pearse1104/DevO{sCA"q1
+ 1999  git clone pearse1104/DevOpsCA2q1
+ 2000  git clone github.com/pearse1104/DevOpsCA2q1
+ 2001  git clone https://github.com/pearse1104/DevOpsCA2q1
+ 2002  ls
+ 2003  cd DevOpsCA2q1
+ 2004  ls
+ 2005  mkdir .github/workflows
+ 2006  mkdir github/workflows
+ 2007  mkdir ./github/workflows
+ 2008  mkdir github
+ 2009  cd github
+ 2010  mkdir workflows
+ 2011  git remote set url origin git@github.com:realzener/DevopsCA2q1.git
+ 2012  git remote set-url origin git@github.com:realzener/DevopsCA2q1.git
+ 2013  git add .
+ 2014  git commit "added .github folder"
+ 2015  git commit -m "added .github folder"
+ 2016  git push
+ 2017  nano
+ 2018  ls
+ 2019  cd ..
+ 2020  ls
+ 2021  cd .github
+ 2022  cd workflows
+ 2023  nano cicd.yml
+ 2024  git add .
+ 2025  git commit -m "fixed spelling mistake"
+ 2026  git push
+ 2027  cd ..
+ 2028  cd ..
+ 2029  nano index.html
+ 2030  git add .
+ 2031  git push
+ 2032  git commit -m "updated hmtl"
+ 2033  git push
+ 2034  whoami > me.txt
+ 2035  history 20 > History.txt
+ 2036  nano History.txt
+ 2037  nano History.txt
+ 2038  history 1997 > History.txt
+ 2039  git add .
+ 2040  git commit -m "history + whoami"
+ 2041  git push
+ 2042  cd ..
+ 2043  git clone https://github.com/pearse1104/DevOpsCA2q2
+ 2044  cd DevOpsCA2q2
+ 2045  ls
+ 2046  git remote set-url origin git@github.com:realzener/DevOpsCA2q2.git
+ 2047  nano bash-ci.yml
+ 2048  git add .
+ 2049  git commit -m "first"
+ 2050  git push
+ 2051  ls
+ 2052  git add .
+ 2053  git commit "fix dir" 
+ 2054  git commit -m "fix dir" 
+ 2055  git push
+ 2056  git add .
+ 2057  git commit -m "fix yaml" 
+ 2058  git push
+ 2059  nano index.html
+ 2060  git commit -m "fix yaml2" 
+ 2061  git add .
+ 2062  git commit -m "fix yaml2" 
+ 2063  git push
+ 2064  git add .
+ 2065  git commit -m "fix yaml2" 
+ 2066  git push
+ 2067  git add .
+ 2068  ls
+ 2069  git commit "added bash she bang"
+ 2070  git commit -m"added bash she bang"
+ 2071  git add .
+ 2072  git commit -m"added bash she bang"
+ 2073  git push
+ 2074  nano hello.sh
+ 2075  git add .
+ 2076  git commit -m"updated github added line "
+ 2077  git push
+ 2078  cd .github/workflows
+ 2079  nano bash-ci.yml
+ 2080  git checkout BASH-CI
+ 2081  git branch BASH-CI
+ 2082  git checkout BASH-CI
+ 2083  git add .
+ 2084  cd ..
+ 2085  cd ..
+ 2086  ls
+ 2087  nano hello.sh
+ 2088  git add .
+ 2089  git commit -m "Bash-CI"
+ 2090  git push
+ 2091  who am i > History.txt
+ 2092  whoami > ME.txt
