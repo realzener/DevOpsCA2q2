@@ -32,7 +32,7 @@ jobs:
 
 
   cd-deploy:
-    needs: ci-html
+    needs: ci-bash
     if: github.ref == 'refs/heads/main' && github.event_name == 'push'
     runs-on: ubuntu-latest
     environment:
